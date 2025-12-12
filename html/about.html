@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dash City Saxone Quartet | About</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* Specific styles for the Quartet members */
+        .member-container {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        .member-card {
+            width: 20%; /* Adjusted for four members */
+            margin: 10px;
+        }
+        .member-card img {
+            width: 100%;
+            max-width: 150px;
+            height: auto;
+            border-radius: 50%; /* Makes the images circular */
+            border: 3px solid var(--color-dark);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .member-card h3 {
+            margin-bottom: 5px;
+            color: var(--color-accent);
+        }
+        .member-card p {
+            margin-top: 0;
+            font-style: italic;
+        }
+        @media (max-width: 768px) {
+            .member-card {
+                width: 45%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="../images/Logo.jpg" alt="Dash City Saxone Quartet Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="performances.html">Performances</a></li>
+                <li class="current-page"><a href="about.html">About The Group</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content-area" id="about-content">
+        <h1 style="text-align: center;">About the Quartet</h1>
+
+        <div class="member-container">
+            <div class="member-card">
+                <img src="https://via.placeholder.com/150/d7d1c1/162a39?text=Sarah" alt="Sarah Chen">
+                <h3>Sarah Chen</h3>
+                <p>Soprano Saxophone</p>
+            </div>
+            <div class="member-card">
+                <img src="https://via.placeholder.com/150/d7d1c1/162a39?text=Michael" alt="Michael O'Neal">
+                <h3>Michael O'Neal</h3>
+                <p>Alto Saxophone</p>
+            </div>
+            <div class="member-card">
+                <img src="https://via.placeholder.com/150/d7d1c1/162a39?text=David" alt="David Ramirez">
+                <h3>David Ramirez</h3>
+                <p>Tenor Saxophone</p>
+            </div>
+            <div class="member-card">
+                <img src="https://via.placeholder.com/150/d7d1c1/162a39?text=Emily" alt="Emily White">
+                <h3>Emily White</h3>
+                <p>Baritone Saxophone</p>
+            </div>
+        </div>
+
+        <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+            Formed in 2023, the Dash City Saxone Quartet quickly established itself as one of North Carolina's premier chamber music ensembles. Dedicated to both commissioning new works and performing staples of the saxophone quartet repertoire, Dash City strives to connect with audiences through innovative programming and passionate performance. All members are graduates of the UNC School of the Arts and actively teach and perform across the Piedmont region.
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2025 Dash City Saxone Quartet
+    </footer>
+</body>
+</html>
